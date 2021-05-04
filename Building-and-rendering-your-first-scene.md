@@ -74,10 +74,6 @@ After ending that, remember to release every unmanaged resource.
 		texture2.Dispose();
 		fxaa.Dispose();
 		
-		// Behaviours desn't use unmanaged resources.
+		// Behaviours doesn't use unmanaged resources.
 
-Have fun.
-
-Giuseppe Lanna
-02-05-2021
 > Written with [StackEdit](https://stackedit.io/).
