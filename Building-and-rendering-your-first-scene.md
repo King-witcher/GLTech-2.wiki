@@ -1,5 +1,3 @@
-## Building and rendering your first scene
-
 We start by importing textures from Bitmaps. Each texture represents a single 32-bits-per-pixel image that can be used by many objects, wich can resize and offset it any different ways you want. There are two different ways that result in the same thing:
 
 	// using System.Drawing;
